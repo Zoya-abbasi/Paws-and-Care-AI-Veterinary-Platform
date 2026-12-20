@@ -1,0 +1,6 @@
+{
+  "name": "Paws & Care",
+  "description": "AI-powered veterinary clinic, pet care, and MCP-connected operations platform for Paws & Care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

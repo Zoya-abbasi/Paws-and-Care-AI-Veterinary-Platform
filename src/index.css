@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --color-forest-950: #0E231A;
+  --color-forest-900: #163327;
+  --color-forest-800: #1E4333;
+  --color-forest-700: #295743;
+  --color-sage-600: #4F6F5C;
+  --color-sage-500: #6F8E7A;
+  --color-sage-300: #B9CBBF;
+  --color-sage-100: #E4ECE6;
+  --color-sage-50: #F2F6F3;
+
+  --color-ivory-50: #FCFBF8;
+  --color-ivory-100: #FBF9F5;
+  --color-ivory-200: #F3EFE7;
+  --color-ivory-300: #E6E0D4;
+
+  --color-charcoal-900: #1A1F1C;
+  --color-charcoal-700: #3E4641;
+  --color-charcoal-500: #5E6761;
+  --color-charcoal-400: #7B837D;
+
+  --color-gold-600: #9A793B;
+  --color-gold-500: #B89452;
+  --color-gold-400: #C8A86B;
+  --color-gold-100: #F5EEDF;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ivory-100);
+    color: var(--color-charcoal-900);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-ivory-100);
+    color: var(--color-charcoal-900);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, textarea, select {
+    &:focus-visible {
+      outline: 2px solid var(--color-forest-700);
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for editorial feel */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(22, 51, 39, 0.16);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(22, 51, 39, 0.28);
+}
+
+/* Markdown prose inside AI Assistant and research views */
+.paws-prose {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--color-charcoal-900);
+}
+.paws-prose p {
+  margin-bottom: 0.65rem;
+}
+.paws-prose p:last-child {
+  margin-bottom: 0;
+}
+.paws-prose ul, .paws-prose ol {
+  margin: 0.5rem 0 0.75rem 1.25rem;
+}
+.paws-prose ul {
+  list-style-type: disc;
+}
+.paws-prose ol {
+  list-style-type: decimal;
+}
+.paws-prose li {
+  margin-bottom: 0.25rem;
+}
+.paws-prose strong {
+  font-weight: 600;
+  color: var(--color-forest-900);
+}
+.paws-prose a {
+  color: var(--color-forest-700);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.paws-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--color-ivory-200);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+.paws-prose pre {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  background: var(--color-forest-950);
+  color: var(--color-ivory-100);
+  padding: 0.875rem 1rem;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+}
+.paws-prose pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+.paws-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+}
+.paws-prose th, .paws-prose td {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--color-ivory-300);
+}
+.paws-prose th {
+  font-weight: 600;
+  color: var(--color-forest-900);
+}
